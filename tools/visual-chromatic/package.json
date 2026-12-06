@@ -6,9 +6,9 @@
     "e2e:chromatic": "playwright test --config ./playwright.chromatic.config.js ./e2e/visual-pack.pw.js"
   },
   "devDependencies": {
-    "@chromatic-com/playwright": "^1.0.0",
-    "@playwright/test": "1.65.1",
-    "chromatic": "^18.15.0"
+    "@chromatic-com/playwright": "^1.1.0",
+    "@playwright/test": "1.65.2",
+    "chromatic": "^18.15.6"
   },
   "overrides": {
     "esbuild": ">=0.28.1 <0.29",
